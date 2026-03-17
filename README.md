@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Dmytro
 
-<!--
-**dpworkar/dpworkar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science and Econometrics student focused on Data Analytics and SAP.
 
-Here are some ideas to get you started:
+## Skills
+- Excel
+- SQL
+- Power BI
+- Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently
+- Building data analytics projects
+- Learning SAP and business data analysis
